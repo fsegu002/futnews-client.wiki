@@ -9,4 +9,5 @@
 #### Build image and run container with docker 
 `docker-compose up --build`
 
-#### Stop container by pressing `Ctrl + C`
+#### Stop container by pressing 
+`Ctrl + C`
